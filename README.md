@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · odlljon</sub></p>
 <h1>Nuriddinov Odiljon</h1>
-<h2>Backend or systems engineer</h2>
+<h2>Backend Developer</h2>
 <p>Backend Developer</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Uzbekistan, Tashkent Region, Buka District  · Building at Google,Meta,Open AI</sub></p>
