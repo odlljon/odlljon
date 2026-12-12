@@ -17,11 +17,27 @@
 
 I'm a backend developer based in Uzbekistan. I build web applications and REST APIs with Python and Django. I'm also exploring data analysis as I work toward AI engineering.
 
-## Tech stack
+## Technical expertise
 
-**Backend** · Python, Django, DRF, FastAPI  
-**Data and jobs** · SQL, PostgreSQL, Redis, Celery  
-**DevOps and tools** · Linux, Ubuntu, Docker, Kubernetes, Git, Postman
+**Backend & APIs**  
+**Python · Django · Django REST Framework · FastAPI**  
+Web applications, REST API design, serialization, and request validation.
+
+**Databases & caching**  
+**PostgreSQL · SQL · Redis**  
+Relational data modeling, SQL queries, and application caching.
+
+**Background processing**  
+**Celery · Redis**  
+Task queues and asynchronous background jobs.
+
+**DevOps & infrastructure**  
+**Linux · Ubuntu · Docker · Kubernetes**  
+Linux environments, containerized applications, and container orchestration.
+
+**Development workflow**  
+**Git · Postman**  
+Version control and API testing.
 
 ## Featured projects
 
