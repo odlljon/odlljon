@@ -6,7 +6,7 @@ I build backend applications and REST APIs, with a focus on relational data, bac
 
 ## Engineering stack
 
-<img src="assets/engineering-logos.svg" width="100%" alt="Engineering stack: Python, Django, Django REST Framework, FastAPI, PostgreSQL, SQL, Redis, Celery, Docker, Kubernetes, Linux, Ubuntu, DevOps, NumPy, Pandas, C++, Git, Postman.">
+<img src="assets/engineering-logos.svg" width="100%" alt="Engineering stack: Python, Django, Django REST Framework, FastAPI, PostgreSQL, Redis, Celery, Docker, Kubernetes, Linux, Ubuntu, DevOps, NumPy, Pandas, C++, Git, Postman.">
 
 ## Selected projects
 
