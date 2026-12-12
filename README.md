@@ -1,68 +1,62 @@
-![Nuriddinov Odiljon — animated tech stack](assets/profile-stack.svg)
+<img src="assets/profile-stack.svg" alt="Animated overview of Odiljon’s backend and DevOps stack" width="100%">
 
-<h1 align="center">Nuriddinov Odiljon</h1>
+# Nuriddinov Odiljon · Python Backend Developer
 
-<p align="center">
-  <strong>Python Backend Developer</strong><br>
-  Django · REST APIs · PostgreSQL · Docker
-</p>
+I build backend applications and REST APIs, with a focus on relational data, background processing, and containerized development.
 
-<p align="center">
-  <a href="#featured-projects">Featured projects</a> ·
-  <a href="#currently-learning">Currently learning</a> ·
-  <a href="https://github.com/DjangoPBE-011">DjangoPBE-011</a>
-</p>
+[Selected projects](#selected-projects) · [Engineering stack](#engineering-stack) · [DjangoPBE-011](https://github.com/DjangoPBE-011)
 
----
+## Engineering stack
 
-I'm a backend developer based in Uzbekistan. I build web applications and REST APIs with Python and Django. I'm also exploring data analysis as I work toward AI engineering.
+### Backend & APIs
 
-## Technical expertise
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=3776AB&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-0C663F?style=for-the-badge&labelColor=0C663F&logo=django&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A32638?style=for-the-badge&labelColor=A32638&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796D?style=for-the-badge&labelColor=00796D&logo=fastapi&logoColor=white)
 
-**Backend & APIs**  
-**Python · Django · Django REST Framework · FastAPI**  
-Web applications, REST API design, serialization, and request validation.
 
-**Databases & caching**  
-**PostgreSQL · SQL · Redis**  
-Relational data modeling, SQL queries, and application caching.
+### Data & background jobs
 
-**Background processing**  
-**Celery · Redis**  
-Task queues and asynchronous background jobs.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&labelColor=336791&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4C5791?style=for-the-badge&labelColor=4C5791) ![Redis](https://img.shields.io/badge/Redis-C72E27?style=for-the-badge&labelColor=C72E27&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-A9CC54?style=for-the-badge&labelColor=A9CC54&logo=celery&logoColor=172915)
 
-**DevOps & infrastructure**  
-**Linux · Ubuntu · Docker · Kubernetes**  
-Linux environments, containerized applications, and container orchestration.
 
-**Development workflow**  
-**Git · Postman**  
-Version control and API testing.
+### DevOps & infrastructure
 
-## Featured projects
+![Docker](https://img.shields.io/badge/Docker-087BBB?style=for-the-badge&labelColor=087BBB&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&labelColor=326CE5&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&labelColor=FCC624&logo=linux&logoColor=191919) ![Ubuntu](https://img.shields.io/badge/Ubuntu-AD3B18?style=for-the-badge&labelColor=AD3B18&logo=ubuntu&logoColor=white)
+
+
+### Developer tools
+
+![Git](https://img.shields.io/badge/Git-BB3925?style=for-the-badge&labelColor=BB3925&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-B94117?style=for-the-badge&labelColor=B94117&logo=postman&logoColor=white)
+
+## Selected projects
 
 ### [MediCore-AI](https://github.com/DjangoPBE-011/MediCore-AI)
 
-A clinic backend with role-based access and API documentation. The repository includes Docker Compose, an OpenAPI specification, and instructions for running Django tests.
+**Electronic medical certificate system for outpatient clinics.** Doctors can issue certificates, patients can view their approved documents, and administrators can manage clinic records. The backend includes role-based access, audit records, and QR verification that returns limited information.
 
-`Django REST Framework` · `PostgreSQL` · `Docker` · `OpenAPI`
+**Stack** · Django REST Framework, PostgreSQL, Docker Compose, OpenAPI  
+[API specification](https://github.com/DjangoPBE-011/MediCore-AI/blob/main/openapi.yaml) · [Setup and tests](https://github.com/DjangoPBE-011/MediCore-AI#ishga-tushirish)
+
+### [AyolUchun](https://github.com/DjangoPBE-011/AyolUchun)
+
+**Online course platform backend.** Its data model links categories, courses, modules, and video lessons. The codebase includes promo codes and localization support.
+
+**Stack** · Django, Django REST Framework, Simple JWT, django-modeltranslation  
+[Course data models](https://github.com/DjangoPBE-011/AyolUchun/blob/main/apps/courses/models.py) · [Project dependencies](https://github.com/DjangoPBE-011/AyolUchun/blob/main/pyproject.toml)
 
 ### [TodoRest](https://github.com/DjangoPBE-011/TodoRest)
 
-A Django practice project that covers models, serializers, and REST endpoints. The repository includes Postman files for trying the API.
+**Task management API.** A Django project with a dedicated task module, serializers, and endpoints. The Postman files let you try requests against the API.
 
-`Django` · `Django REST Framework` · `Postman`
+**Stack** · Django, Django REST Framework, Postman  
+[Task module](https://github.com/DjangoPBE-011/TodoRest/tree/main/apps/todo) · [Postman files](https://github.com/DjangoPBE-011/TodoRest/tree/main/postman)
 
-### [SmartInventory](https://github.com/odlljon/SmartInventory)
+### [Anonim Bot](https://github.com/odlljon/Anonim_bot)
 
-A personal Python practice project focused on inventory management.
+**Telegram bot for anonymous Q&A.** Users share a personal link to receive questions and reply in Telegram. The bot uses asynchronous SQLite access.
 
-`Python`
+**Stack** · Python, aiogram, SQLite, aiosqlite  
+[Bot handlers](https://github.com/odlljon/Anonim_bot/tree/main/handlers)
 
 ## Currently learning
 
-I'm practicing data analysis in Jupyter with [Pandas](https://github.com/odlljon/Pandas) and [NumPy](https://github.com/odlljon/NumPy). My examples cover tabular data and numerical operations.
-
-## More work
-
-Browse my [personal repositories](https://github.com/odlljon?tab=repositories) and other Django projects in [DjangoPBE-011](https://github.com/orgs/DjangoPBE-011/repositories).
+I explore data analysis in Jupyter through my [Pandas](https://github.com/odlljon/Pandas) and [NumPy](https://github.com/odlljon/NumPy) notebooks.
