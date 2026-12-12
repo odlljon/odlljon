@@ -1,3 +1,5 @@
+![Nuriddinov Odiljon — animated tech stack](assets/profile-stack.svg)
+
 <h1 align="center">Nuriddinov Odiljon</h1>
 
 <p align="center">
@@ -14,6 +16,12 @@
 ---
 
 I'm a backend developer based in Uzbekistan. I build web applications and REST APIs with Python and Django. I'm also exploring data analysis as I work toward AI engineering.
+
+## Tech stack
+
+**Backend** · Python, Django, DRF, FastAPI  
+**Data and jobs** · SQL, PostgreSQL, Redis, Celery  
+**DevOps and tools** · Linux, Ubuntu, Docker, Kubernetes, Git, Postman
 
 ## Featured projects
 

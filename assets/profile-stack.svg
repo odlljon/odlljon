@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="413" viewBox="0 0 1000 413">
+  <defs>
+    <linearGradient id="bg">
+      <stop stop-color="#10272e"/>
+      <stop offset="1" stop-color="#241843"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="411" rx="24" fill="url(#bg)" stroke="#495677"/>
+  <g font-family="Arial, sans-serif">
+    <text x="26" y="38" fill="#7cf5dc" font-size="15">@odlljon · UZBEKISTAN</text>
+    <text x="26" y="87" fill="#fff" font-size="49" font-weight="bold">Nuriddinov Odiljon</text>
+    <text x="26" y="124" fill="#b9cae8" font-size="25">Python Backend Developer</text>
+    
+      <rect x="26" y="157" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="26" y="157" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="0s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="43" y="187" fill="#edf4ff" font-size="22">Python</text>
+      <rect x="264" y="157" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="264" y="157" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="1s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="281" y="187" fill="#edf4ff" font-size="22">Django</text>
+      <rect x="502" y="157" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="502" y="157" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="2s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="519" y="187" fill="#edf4ff" font-size="22">DRF</text>
+      <rect x="740" y="157" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="740" y="157" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="3s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="757" y="187" fill="#edf4ff" font-size="22">FastAPI</text>
+      <rect x="26" y="215" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="26" y="215" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="4s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="43" y="245" fill="#edf4ff" font-size="22">SQL</text>
+      <rect x="264" y="215" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="264" y="215" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="5s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="281" y="245" fill="#edf4ff" font-size="22">Docker</text>
+      <rect x="502" y="215" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="502" y="215" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="6s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="519" y="245" fill="#edf4ff" font-size="22">Git</text>
+      <rect x="740" y="215" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="740" y="215" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="7s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="757" y="245" fill="#edf4ff" font-size="22">Postman</text>
+      <rect x="26" y="273" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="26" y="273" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="8s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="43" y="303" fill="#edf4ff" font-size="22">Redis</text>
+      <rect x="264" y="273" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="264" y="273" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="9s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="281" y="303" fill="#edf4ff" font-size="22">Celery</text>
+      <rect x="502" y="273" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="502" y="273" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="10s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="519" y="303" fill="#edf4ff" font-size="22">Kubernetes</text>
+      <rect x="740" y="273" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="740" y="273" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="11s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="757" y="303" fill="#edf4ff" font-size="22">Linux</text>
+      <rect x="26" y="331" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="26" y="331" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="12s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="43" y="361" fill="#edf4ff" font-size="22">Ubuntu</text>
+      <rect x="264" y="331" width="222" height="46" rx="12" fill="#1d2a49"/>
+      <rect x="264" y="331" width="222" height="46" rx="12"
+            fill="#245975" stroke="#7cf5dc" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0"
+                 keyTimes="0;0.012;0.058;0.0714286;1"
+                 begin="13s" dur="14s" repeatCount="indefinite"/>
+      </rect>
+      <text x="281" y="361" fill="#edf4ff" font-size="22">DevOps</text>
+  </g>
+</svg>
