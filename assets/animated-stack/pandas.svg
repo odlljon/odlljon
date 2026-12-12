@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="86" viewBox="0 0 188 86" role="img" aria-label="Pandas">
+  <defs>
+    <linearGradient id="face" x2="0" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#29354b"/><stop offset="1" stop-color="#141d30"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#c4a8ff"/><stop offset="1" stop-color="#c4a8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="94" cy="75" rx="82" ry="7" fill="#070b14" opacity=".55">
+    <animate attributeName="opacity" values=".55;.27;.55;.55" keyTimes="0;.24;.47;1" dur="5.6s" begin="-1.81s" repeatCount="indefinite"/>
+  </ellipse>
+  <g font-family="Arial, sans-serif">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0;0 0"
+      keyTimes="0;.24;.47;1" calcMode="spline" keySplines=".22 .65 .42 1;.36 0 .62 1;0 0 1 1" dur="5.6s" begin="-1.81s" repeatCount="indefinite"/>
+    <rect x="4" y="19" width="180" height="54" rx="13" fill="#0b1221" stroke="#26394e"/>
+    <rect x="4" y="15" width="180" height="56" rx="13" fill="#192741"/>
+    <rect x="4" y="11" width="180" height="57" rx="13" fill="url(#face)" stroke="#52647f"/>
+    <path d="M16 12h155" stroke="url(#light)" stroke-width="1.7" opacity=".64"/>
+    <rect x="4" y="11" width="180" height="57" rx="13" fill="none" stroke="#c4a8ff" opacity=".2">
+      <animate attributeName="opacity" values=".2;.88;.2;.2" keyTimes="0;.24;.47;1" dur="5.6s" begin="-1.81s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(13 20)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0 19 19;-9 19 19;7 19 19;0 19 19;0 19 19"
+          keyTimes="0;.16;.30;.50;1" dur="5.6s" begin="-1.81s" repeatCount="indefinite"/>
+        <rect x="7" y="5" width="5" height="16" rx="1" fill="#a89aff"/><rect x="7" y="25" width="5" height="7" rx="1" fill="#f27bce"/><rect x="16" y="8" width="5" height="7" rx="1" fill="#ffd46a"/><rect x="16" y="18" width="5" height="15" rx="1" fill="#a89aff"/><rect x="26" y="4" width="5" height="11" rx="1" fill="#a89aff"/><rect x="26" y="19" width="5" height="10" rx="1" fill="#f27bce"/>
+      </g>
+    </g>
+    <text x="60" y="37" fill="#f0f5ff" font-size="17" font-weight="bold">Pandas</text>
+    <text x="60" y="54" fill="#c4a8ff" font-size="8.5" font-family="monospace" letter-spacing=".55">DATA ANALYSIS</text>
+  </g>
+</svg>

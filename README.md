@@ -1,4 +1,4 @@
-<img src="assets/profile-stack.svg" alt="Animated overview of Odiljon’s backend and DevOps stack" width="100%">
+<img src="assets/animated-stack/hero.svg" alt="Nuriddinov Odiljon, Python Backend Developer" width="100%">
 
 # Nuriddinov Odiljon · Python Backend Developer
 
@@ -10,22 +10,23 @@ I build backend applications and REST APIs, with a focus on relational data, bac
 
 ### Backend & APIs
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=3776AB&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-0C663F?style=for-the-badge&labelColor=0C663F&logo=django&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A32638?style=for-the-badge&labelColor=A32638&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796D?style=for-the-badge&labelColor=00796D&logo=fastapi&logoColor=white)
+<img src="assets/animated-stack/python.svg" width="188" height="86" alt="Python"> <img src="assets/animated-stack/django.svg" width="188" height="86" alt="Django"> <img src="assets/animated-stack/drf.svg" width="188" height="86" alt="Django REST Framework"> <img src="assets/animated-stack/fastapi.svg" width="188" height="86" alt="FastAPI">
 
+### Databases & background jobs
 
-### Data & background jobs
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&labelColor=336791&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4C5791?style=for-the-badge&labelColor=4C5791) ![Redis](https://img.shields.io/badge/Redis-C72E27?style=for-the-badge&labelColor=C72E27&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-A9CC54?style=for-the-badge&labelColor=A9CC54&logo=celery&logoColor=172915)
-
+<img src="assets/animated-stack/postgresql.svg" width="188" height="86" alt="PostgreSQL"> <img src="assets/animated-stack/sql.svg" width="188" height="86" alt="SQL"> <img src="assets/animated-stack/redis.svg" width="188" height="86" alt="Redis"> <img src="assets/animated-stack/celery.svg" width="188" height="86" alt="Celery">
 
 ### DevOps & infrastructure
 
-![Docker](https://img.shields.io/badge/Docker-087BBB?style=for-the-badge&labelColor=087BBB&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&labelColor=326CE5&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&labelColor=FCC624&logo=linux&logoColor=191919) ![Ubuntu](https://img.shields.io/badge/Ubuntu-AD3B18?style=for-the-badge&labelColor=AD3B18&logo=ubuntu&logoColor=white)
+<img src="assets/animated-stack/docker.svg" width="188" height="86" alt="Docker"> <img src="assets/animated-stack/kubernetes.svg" width="188" height="86" alt="Kubernetes"> <img src="assets/animated-stack/linux.svg" width="188" height="86" alt="Linux"> <img src="assets/animated-stack/ubuntu.svg" width="188" height="86" alt="Ubuntu">
 
+### Data & programming
+
+<img src="assets/animated-stack/numpy.svg" width="188" height="86" alt="NumPy"> <img src="assets/animated-stack/pandas.svg" width="188" height="86" alt="Pandas"> <img src="assets/animated-stack/cpp.svg" width="188" height="86" alt="C++">
 
 ### Developer tools
 
-![Git](https://img.shields.io/badge/Git-BB3925?style=for-the-badge&labelColor=BB3925&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-B94117?style=for-the-badge&labelColor=B94117&logo=postman&logoColor=white)
+<img src="assets/animated-stack/git.svg" width="188" height="86" alt="Git"> <img src="assets/animated-stack/postman.svg" width="188" height="86" alt="Postman">
 
 ## Selected projects
 

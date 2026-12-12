@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="86" viewBox="0 0 188 86" role="img" aria-label="Postman">
+  <defs>
+    <linearGradient id="face" x2="0" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#29354b"/><stop offset="1" stop-color="#141d30"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#ffae7d"/><stop offset="1" stop-color="#ffae7d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="94" cy="75" rx="82" ry="7" fill="#070b14" opacity=".55">
+    <animate attributeName="opacity" values=".55;.27;.55;.55" keyTimes="0;.24;.47;1" dur="5.6s" begin="-3.52s" repeatCount="indefinite"/>
+  </ellipse>
+  <g font-family="Arial, sans-serif">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0;0 0"
+      keyTimes="0;.24;.47;1" calcMode="spline" keySplines=".22 .65 .42 1;.36 0 .62 1;0 0 1 1" dur="5.6s" begin="-3.52s" repeatCount="indefinite"/>
+    <rect x="4" y="19" width="180" height="54" rx="13" fill="#0b1221" stroke="#26394e"/>
+    <rect x="4" y="15" width="180" height="56" rx="13" fill="#192741"/>
+    <rect x="4" y="11" width="180" height="57" rx="13" fill="url(#face)" stroke="#52647f"/>
+    <path d="M16 12h155" stroke="url(#light)" stroke-width="1.7" opacity=".64"/>
+    <rect x="4" y="11" width="180" height="57" rx="13" fill="none" stroke="#ffae7d" opacity=".2">
+      <animate attributeName="opacity" values=".2;.88;.2;.2" keyTimes="0;.24;.47;1" dur="5.6s" begin="-3.52s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(13 20)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0 19 19;-9 19 19;7 19 19;0 19 19;0 19 19"
+          keyTimes="0;.16;.30;.50;1" dur="5.6s" begin="-3.52s" repeatCount="indefinite"/>
+        <circle cx="19" cy="19" r="16" fill="#f97941"/><path d="M10 26l5-1 12-12-3-3-12 12z" fill="#fff7f1"/><path d="M13 25l10-12" stroke="#f97941" stroke-width="1.5"/><circle cx="26" cy="11" r="3.1" fill="none" stroke="#fff7f1" stroke-width="1.4"/>
+      </g>
+    </g>
+    <text x="60" y="37" fill="#f0f5ff" font-size="17" font-weight="bold">Postman</text>
+    <text x="60" y="54" fill="#ffae7d" font-size="8.5" font-family="monospace" letter-spacing=".55">API TESTING</text>
+  </g>
+</svg>
