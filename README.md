@@ -1,3 +1,5 @@
+<a href="https://github.com/odlljon"><img src="assets/hero.svg" width="100%" alt="Hi, I'm Nuriddinov Odiljon, Backend Developer"></a>
+
 # Nuriddinov Odiljon · Python Backend Developer
 
 I build backend applications and REST APIs, with a focus on relational data, background processing, and containerized development.
